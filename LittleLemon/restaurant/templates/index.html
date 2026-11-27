@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <h2>Welcome to Little Lemon</h2>
+  <p>A family owned Mediterranean restaurant in Chicago, serving traditional recipes with a modern twist.</p>
+  <p><a class="btn" href="{% url 'menu' %}">See our menu</a></p>
+</section>
+<section>
+  <h3>Book a table</h3>
+  <p>Table bookings are available through our API at <code>/api/bookings/</code>.</p>
+</section>
+{% endblock %}
